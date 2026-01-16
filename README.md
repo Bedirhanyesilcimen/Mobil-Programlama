@@ -1,16 +1,7 @@
-# pazarlama_depo_app
+Bu uygulama Aynen ELDİVEN şirketi içinde bulunan depo ve pazarlama personellerinin çalışmalarını rahatlatmayı hedeflemektedir. 
 
-A new Flutter project.
+Bu uygulama şirkette sürekli dönen kağıtla not tutma, sürekli excel kullanma ve sürekli bilgisayara bakarak soru cevaplama sorunun çözmek üzerine hazırlanmıştır. 
 
-## Getting Started
+Bu uygulamanın indirildiği şirkette çalışan ve uygulama sahibi adminin kullanıcı olarak eklediği herkes her telefonda kullanır. Kısıtlı bir süre olduğu için daha fazla bölüm eklenmemiştir, uygulamayı daha çok boğmamak için ilerleyen zamanlarda daha da geliştirmesi planlanmaktadır.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Youtube linki: https://youtu.be/aW399qpEd1E
